@@ -1,4 +1,5 @@
-# Description:(Backend) Các hàm tiện ích để tiền xử lý dữ liệu, huấn luyện mô hình máy học và thực hiện dự đoán khách hàng hủy bỏ dịch vụ trực tuyến.
+# Description:(Backend) Phần này chứa các hàm tiện ích để tiền xử lý dữ liệu, huấn luyện mô hình máy học và thực hiện dự đoán khách hàng hủy bỏ dịch vụ trực tuyến.
+# Việc đặt các hàm này trong utils.py giúp tái sử dụng chúng dễ dàng trong nhiều ứng dụng khác mà không cần viết lại.
 # Các hàm này được sử dụng trong file demo.py để huấn luyện mô hình và dự đoán khách hàng hủy bỏ dịch vụ trực tuyến.
 #------------------------------------------------------------
 #Import các thư viện cần thiết

@@ -1,4 +1,4 @@
-# Description:(Frontend) Ứng dụng web để huấn luyện mô hình và dự đoán khách hàng hủy bỏ dịch vụ trực tuyến.
+# Description:(Frontend) Phần này để setup ứng dụng web để huấn luyện mô hình và dự đoán khách hàng hủy bỏ dịch vụ trực tuyến.
 #------------------------------------------------------------
 #Import các thư viện cần thiết
 import streamlit as st
