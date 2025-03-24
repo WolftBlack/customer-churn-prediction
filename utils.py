@@ -61,7 +61,7 @@ def classifier_model(X, y, ml_algorithm):
     model = classifier_algorithms[ml_algorithm]
     model.fit(np.array(X_smote), y_smote)
     
-    # Lưu mô hình vào file .pkl
+    # Lưu mô hình vào file .pkl - (f"model/{ml_algorithm}.pkl", "wb")
     pickle.dump(model, open(f"{ml_algorithm}.pkl", 'wb'))
     
     # Đánh giá mô hình
